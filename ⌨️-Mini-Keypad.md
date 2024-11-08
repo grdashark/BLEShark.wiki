@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center" style="font-family: Arial, sans-serif; font-size: 18px;">
-  <i>Customize and control your BLEShark Nano using the Mini Keypad feature, with simple command editing through a captive portal interface.</i>
+  <i>Customize and control your BLEShark Nano using the Mini Keypad feature, with simple command editing through the Extra Settings Mode.</i>
 </p>
 
 ## <span style="color: #E67E22;">❓ How to Use</span>
