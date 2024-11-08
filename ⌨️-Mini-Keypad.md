@@ -12,7 +12,7 @@
   To use the Mini Keypad, open the app and connect to the BLEShark Nano using BLE.
 </p>
 
-<h3 style="font-family: Arial, sans-serif;">Commands:</h3>
+<strong>Commands:</strong>
 <ol style="font-family: Arial, sans-serif;">
   <li>Command #1: [L] x1</li>
   <li>Command #2: [S] x1</li>
