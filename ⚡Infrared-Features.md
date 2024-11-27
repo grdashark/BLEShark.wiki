@@ -133,8 +133,7 @@ command: 61 00 00 00
 </p>
 <ul style="font-family: Arial, sans-serif;">
   <li>Learning signals from existing remotes</li>
-  <li>Sending saved or custom IR signals</li>
-  <li>Scheduling IR signals for timed tasks</li>
+  <li>Sending saved or (hopefully) custom IR signals</li>
   <li>Wide compatibility with devices (TVs, ACs, projectors, etc.)</li>
 </ul>
 
