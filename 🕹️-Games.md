@@ -6,6 +6,14 @@
   <i>Enjoy classic and fun games directly on your BLEShark Nano, wherever you go!</i>
 </p>
 
+## <span style="color: #E67E22;">❓ How to Exit A Game</span>
+
+<p style="font-family: Arial, sans-serif;">
+  To exit any of the games, hold down the [S] button for 2 seconds!
+</p>
+
+## <span style="color: #E67E22;">🎱 Games Available</span>
+
 <h3 style="color: #E67E22; font-family: Arial, sans-serif;">Flappy Bird</h3>
 <p style="font-family: Arial, sans-serif;">
   Fly through the pipes and test your reflexes in this simple yet addictive game.
