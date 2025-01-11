@@ -4,17 +4,15 @@
 
 <p align="center" style="font-family: Arial, sans-serif; font-size: 18px;">
   Welcome to the BLEShark Wiki! This comprehensive resource is your one-stop guide to everything BLEShark Nano. 
-  Designed for tech enthusiasts and pentesters, this ESP-32-based development board pushes the boundaries of creativity, 
-  security, and utility in a compact and powerful package.
 </p>
 
 ## <span style="color: #E67E22;">🔎 What is the BLEShark Nano?</span>
 
 <p style="font-family: Arial, sans-serif;">
-  The BLEShark Nano is a cutting-edge multi-functional device built on the ESP-32 platform. 
-  It seamlessly integrates Bluetooth Low Energy (BLE) and Wi-Fi functionalities into a sleek, pocket-sized tool with 
+  The BLEShark Nano is a multi-functional device built on the ESP32-C3 XIAO. 
+  It integrates Bluetooth Low Energy (BLE), Wi-Fi, and Infrared (IR) functionalities into a sleek, pocket-sized tool with 
   endless possibilities. Whether you're exploring wireless protocols, testing security vulnerabilities, or simply 
-  enjoying its array of apps and games, the BLEShark Nano redefines convenience and versatility.
+  enjoying its array of apps and games, the BLEShark Nano redefines convenience and versatility!
 </p>
 
 ### Key Features:
@@ -23,32 +21,32 @@
   <li><strong>BLE and Wi-Fi Spamming:</strong> Disrupt wireless networks with customizable spamming options.</li>
   <li><strong>Wi-Fi Deauthentication:</strong> Perform controlled deauth attacks for security testing.</li>
   <li><strong>Captive Portal:</strong> Deploy a captive portal with any HTML code of your choice (also with Evil Portal. Use where legally permitted).</li>
-  <li><strong>Bad-BT:</strong> Inject custom Bluetooth payloads, similar to a Rubber Ducky but for BLE.</li>
+  <li><strong>Bad-BT:</strong> Inject custom Bluetooth payloads, similar to a Rubber Ducky but wireless.</li>
   <li><strong>A Massive Suite of Apps and Games:</strong> Enjoy built-in apps like a stopwatch, keypad, TxtViewer, and games like Flappy Bird and the no internet game. View all apps <a href="https://github.com/grdashark/BLEShark/wiki/%F0%9F%8C%90-Apps">here</a>, and games <a href="https://github.com/grdashark/BLEShark/wiki/%F0%9F%95%B9%EF%B8%8F-Games">here.</a></li>
   <li><strong>Customize:</strong> Edit settings, load custom scripts, and unlock new capabilities with firmware updates.</li>
 </ul>
 
 <p style="font-family: Arial, sans-serif;">
-  Whether you're a seasoned pentester or a curious beginner, the BLEShark Nano offers a feature-rich platform 
-  to explore wireless security and beyond.
+  Whether you're a seasoned pentester or a beginner, the BLEShark Nano offers a feature-rich platform 
+  to explore wireless security and more.
 </p>
 
 ## <span style="color: #27AE60;">🎛️ Built for Ease of Use</span>
 
 <p style="font-family: Arial, sans-serif;">
-  One of the standout qualities of the BLEShark Nano is its intuitive user experience. The built-in OLED interface and 
-  ergonomic button placement make navigating the device a breeze, even for newcomers. The settings menu includes 
+  One of the standout qualities of the BLEShark Nano is its user experience. The built-in OLED interface and 
+  ergonomic button placement make navigating the device a breeze. The settings menu includes 
   features such as:
 </p>
 
 <ul style="font-family: Arial, sans-serif;">
-  <li><strong>Extra Settings Mode:</strong> Fine-tune every aspect of the device, from BLESpam delays to deauth attack intervals.</li>
-  <li><strong>Keypad Customization:</strong> Define your own macros and commands for quick access during operations.</li>
-  <li><strong>Automatic Updates:</strong> Keep your BLEShark Nano up to date with the latest features and fixes.</li>
+  <li><strong>Extra Settings Mode:</strong> Fine-tune every aspect of the device, from BLESpam delays to keypad settings.</li>
+  <li><strong>Brightness:</strong> Modify your brightness on your display</li>
+  <li><strong>Manual Update:</strong> Manually update the BLEShark Nano (if you have auto updates disablled).</li>
 </ul>
 
 <p style="font-family: Arial, sans-serif;">
-  The device also includes a visually appealing <strong>dark mode</strong> and smooth transitions, making it as stylish as it is functional.
+  The device also includes visually appealing smooth transitions, making it as stylish as it is functional.
 </p>
 
 ## <span style="color: #9B59B6;">⚙️ How to Get Started</span>
@@ -72,8 +70,8 @@
 ## <span style="color: #F1C40F;">🛠️ Advanced Features</span>
 
 <p style="font-family: Arial, sans-serif;">
-  The BLEShark Nano isn't just a tool—it's a playground for innovation. With advanced features like the 
-  <strong>Evil Portal</strong> and <strong>Bad-BT</strong>, you can test and experiment with cutting-edge 
+  The BLEShark Nano isn't just a tool!! It's a playground for hackers. With features like the 
+  <strong>Evil Portal</strong> and <strong>Bad-BT</strong>, you can test and experiment with awesome
   wireless techniques. The device is also compatible custom scripts and files, allowing you to:
 </p>
 
