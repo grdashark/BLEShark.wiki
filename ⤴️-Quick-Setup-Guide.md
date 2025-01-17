@@ -1,4 +1,4 @@
-<h1 align="center">BLEShark Setup Guide ⚙️</h1>
+<h1 align="center">BLEShark Nano - Quick Setup Guide ⚙️</h1>
 
 <p align="center">
   Follow these steps to set up your BLEShark Nano and unlock its full potential!
