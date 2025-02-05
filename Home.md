@@ -52,16 +52,8 @@
 ## <span style="color: #9B59B6;">⚙️ How to Get Started</span>
 
 <p style="font-family: Arial, sans-serif;">
-  Getting started with the BLEShark Nano is simple. Follow these steps to unlock its full potential:
+  Getting started with the BLEShark Nano is simple. Follow <a href="https://github.com/grdashark/BLEShark/wiki/Getting-Started">this guide</a> to set up your BLEShark Nano!
 </p>
-
-<ol style="font-family: Arial, sans-serif;">
-  <li><strong>Power On:</strong> Turn on the BLEShark Nano flipping the switch.</li>
-  <li><strong>Connect:</strong> Press any button, then connect to the Wi-Fi network called "BLEShark Setup".</li>
-  <li><strong>Log in:</strong> Log in with the credentials visible on your BLEShark's screen.</li>
-  <li><strong>Sign in:</strong> Press "scan networks", then sign in to your Wi-Fi network.
-  <li><strong>Explore:</strong> The BLEShark Nano will now download and install the latest firmware. Now, you can dive into all the features on the BLEShark!</li>
-</ol>
 
 <p style="font-family: Arial, sans-serif; font-size: 18px; color: #E74C3C;">
   ⚠️ <strong>Important:</strong> Always use the BLEShark Nano in compliance with local laws and regulations. Unauthorized use for hacking or malicious purposes is strictly prohibited.
