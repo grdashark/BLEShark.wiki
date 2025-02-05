@@ -52,7 +52,7 @@
 ## <span style="color: #9B59B6;">⚙️ How to Get Started</span>
 
 <p style="font-family: Arial, sans-serif;">
-  Getting started with the BLEShark Nano is simple. Follow <a href="https://github.com/grdashark/BLEShark/wiki/Getting-Started">this guide</a> to set up your BLEShark Nano!
+  Getting started with the BLEShark Nano is simple. Follow <a href="https://github.com/grdashark/BLEShark/wiki/Getting-Started">this guide</a> to set it up!
 </p>
 
 <p style="font-family: Arial, sans-serif; font-size: 18px; color: #E74C3C;">
