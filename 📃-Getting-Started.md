@@ -41,29 +41,3 @@ If you use a VPN, the captive portal may not appear! Make sure you disable any V
 
 If you encounter any other issues, contact <code>support@infishark.com</code>
 </p>
-
-<h3 style="font-family: Arial, sans-serif;">Examples:</h3>
-<ul style="font-family: Arial, sans-serif;">
-  <li><code>ctrl+c</code></li>
-  <li><code>ctrl+v</code></li>
-  <li><code>fn+alt+f4</code></li>
-  <li><code>alt+space</code></li>
-</ul>
-
-## <span style="color: #9B59B6;">💬 Keypad Commands</span>
-
-<p style="font-family: Arial, sans-serif;">
-  Available commands include:
-</p>
-<pre style="font-family: Arial, sans-serif;">
-"ctrl", "shift", "alt", "fn", "esc", "enter", "f1", "f2", "f3", "f4", 
-"f5", "f6", "f7", "f8", "f9", "f10", "f11", "f12", "tab", "space", 
-"backspace", "delete", "home", "end", "pageup", "pagedown", "insert", 
-"arrowup", "arrowdown", "arrowleft", "arrowright", "capslock", 
-"numlock", "scrolllock", "meta", "playpause", "stop", "nexttrack", 
-"prevtrack", "volup", "voldown"
-</pre>
-
-<p style="font-family: Arial, sans-serif;">
-  <strong>Meta Key:</strong> Represents the "win" key on Windows or "⌘" key on Mac.
-</p>
