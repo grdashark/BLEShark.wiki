@@ -12,10 +12,10 @@
   There are many different apps dedicated for Infrared. In this guide, we will cover all of them!
 </p>
 
-<h3><strong>🌐 App #1: Universal Remote</strong></h3>
+<h3><strong>🌐 App #1: TV-B-Gone (to be Universal Remote)</strong></h3>
 
 <p style="font-family: Arial, sans-serif;">
-  The "Universal Remote" app is designed to provide quick access to preset infrared commands for common device functions. At the moment, it includes the popular <strong>TV-B-Gone</strong> feature, which allows you to turn off most TVs with a single click. To use this, just press [S] once under the "Universal Remote" app.
+  The "TV-B-Gone" (to be "Universal Remote") app is designed to provide quick access to preset infrared commands for common device functions. At the moment, it includes the popular <strong>TV-B-Gone</strong> feature, which allows you to turn off most TVs with a single click. To use this, just press [S] once under the "TV-B-Gone" app.
 </p>
 
 <p style="font-family: Arial, sans-serif;">
@@ -25,20 +25,8 @@
 <h3><strong>📺 App #2: Remote</strong></h3>
 
 <p style="font-family: Arial, sans-serif;">
-  To use the remote app, open the app up, and aim your BLEShark Nano at the target device. To execute different commands, you will need to preform various shortcuts, which are listed below.
+  To use the remote app, open the app, and aim your BLEShark Nano at the target device. To execute different commands, you will need to preform various shortcuts, which are listed <a href="https://github.com/grdashark/BLEShark/wiki/%E2%8F%A9-Shortcut-Guide-(IR-Remote-&-Keypad)">here</a>.
 </p>
-
-<strong>Shortcuts for Commands:</strong>
-<ul style="font-family: Arial, sans-serif;">
-  <li>Command #1: [L] x1</li>
-  <li>Command #2: [S] x1</li>
-  <li>Command #3: [R] x1</li>
-  <li>Command #4: [L] x2</li>
-  <li>Command #5: [S] x2</li>
-  <li>Command #6: [R] x2</li>
-  <li>Command #7: [L] Hold for 300ms</li>
-  <li>Command #8: [R] Hold for 300ms</li>
-</ul>
 
 <p style="font-family: Arial, sans-serif;">
 With the "remote" app, you can effortlessly transmit commands using shortcuts. Once you get used to these shortcuts, they will offer a significantly faster way to control your TVs, ACs, or other devices compared to the traditional "transmit" app. Instead of navigating through multiple commands, selecting options, and transmitting each signal manually, you’ll enjoy a streamlined experience that saves time and enhances convenience.
@@ -54,12 +42,23 @@ With the "remote" app, you can effortlessly transmit commands using shortcuts. O
 <p style="font-family: Arial, sans-serif;">
   The BLEShark Nano allows you to record infrared signals from remote controls and save them for future use. Here's how:
 </p>
+<h4>TV Remotes:</h4>
 <ol style="font-family: Arial, sans-serif;">
   <li>Open the <strong>"Receive"</strong> app.</li>
-  <li>Point the remote control at the BLEShark Nano's IR receiver (located at the top left corner).</li>
+  <li>Select the remote you would like to save the commands to.</li>
+  <li>Point the TV remote at the BLEShark Nano's IR receiver (located at the top left corner).</li>
+  <li>On the BLEShark Nano's screen, you will see the button to press on the TV remote. Click it!</li>
+  <li>The BLEShark Nano will automatically save the command you have clicked on the TV remote.</li>
+  <li>Repeat the previous two steps until the BLEShark Nano has saved the remote.</li>
+  <li>You're set!</li>
+</ol>
+<h4>Other Remotes/Commands:</h4>
+<ol style="font-family: Arial, sans-serif;">
+  <li>Open the <strong>"Receive"</strong> app.</li>
+  <li>Select the remote you would like to save the commands to.</li>
+  <li>Point the remote at the BLEShark Nano's IR receiver (located at the top left corner).</li>
   <li>Press the button on the remote you want to record. The BLEShark Nano will capture the signal.</li>
   <li>Press [L] to retry, [S] to transmit the command, or [R] to save to save the command.</li>
-  <li>If you press [R], you will be able to save it to any of the three remotes with the "save to remote" pop-up.</li>
   <li>You're set!</li>
 </ol>
 
