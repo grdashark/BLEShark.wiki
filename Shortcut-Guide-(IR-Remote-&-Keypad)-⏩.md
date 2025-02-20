@@ -30,7 +30,7 @@
 <p>
   With the "remote" app, you can effortlessly transmit commands using these shortcuts. Once mastered, these shortcuts provide a significantly faster way to control your TVs, ACs, or other devices compared to the traditional "transmit" app. You’ll save time and enjoy enhanced convenience without navigating through multiple commands. 
 
-And, of course, it wouldn't be a keypad without shortcuts! There are only three buttons, after all 😎
+And, of course, for the keypad, it wouldn't be one without shortcuts! There are only three buttons, after all. 😎
 </p>
 
 <h2>⚠️ Important Note</h2>
