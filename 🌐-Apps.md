@@ -46,7 +46,7 @@
   <li>Like or pause any video with ease.</li>
 </ul>
 
-<strong>⚠️ Important</strong>: On iOS devices, sometimes, the cursor spawns on the top left corner. Use the modify mode by pressing [L] + [R], and you will be able to move the cursor anywhere to make it work!
+<strong>⚠️ Important</strong>: On iOS devices, sometimes, the cursor spawns on the top left corner. Use the modify mode by holding [S] + [R], and you will be able to move the cursor anywhere to make it work!
 
 ## <span style="color: #27AE60;">⏱️ Stopwatch</span>
 
@@ -57,7 +57,7 @@
 <strong>Controls:</strong>
 <ul style="font-family: Arial, sans-serif;">
   <li><strong>[L]</strong> - Reset stopwatch</li>
-  <li><strong>[S]</strong> - Pause/Unpause stopwatch</li>
+  <li><strong>[S]</strong> - Pause/Un-pause stopwatch</li>
 </ul>
 
 ## <span style="color: #F39C12;">⏲️ Timers</span>
@@ -78,11 +78,11 @@
   Exciting new apps are under development and will soon be available on your BLEShark Nano!
 </p>
 
-### ⚒️ Duino-Coin Miner  
-Mine Duino-Coins directly from your BLEShark Nano, turning it into a lightweight, portable cryptocurrency miner.
+### 🎵 Media Controls
+Connect to a Bluetooth-enabled device and control the media on it through commands. (e.g. play/pause, next, previous, ect...)
 
 ### 🖥️ PC Monitor  
-Monitor your PC’s essential stats (CPU, RAM, temperature) and receive real-time updates directly on the BLEShark Nano screen.
+Monitor your PC’s essential stats (CPU, RAM, temperature) and receive real-time updates directly on the BLEShark Nano's screen.
 
 <p style="font-family: Arial, sans-serif; text-align: center;">
   <strong>Stay tuned for future updates and new app releases!</strong>
