@@ -49,7 +49,7 @@ With the "remote" app, you can effortlessly transmit commands using shortcuts. O
   <li>Point the TV remote at the BLEShark Nano's IR receiver (located at the top left corner).</li>
   <li>On the BLEShark Nano's screen, you will see the button to press on the TV remote. Click it!</li>
   <li>The BLEShark Nano will automatically save the command you have clicked on the TV remote.</li>
-  <li>Repeat the previous two steps until the BLEShark Nano has saved the remote.</li>
+  <li>Repeat the previous two steps until the BLEShark Nano has fully saved the remote.</li>
   <li>You're set!</li>
 </ol>
 <h4>Other Remotes/Commands:</h4>
