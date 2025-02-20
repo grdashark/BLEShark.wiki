@@ -54,7 +54,7 @@
 </p>
 
 <p style="font-family: Arial, sans-serif; font-size: 18px; text-align: center;">
-  <strong>Have Questions?</strong> Join the InfiShark <a href="https://discord.gg/NvFn3BqJNh">discord</a> to contact our support team or our community for tips, tricks, and troubleshooting.
+  <strong>Have Questions?</strong> Join the InfiShark <a href="https://discord.gg/NvFn3BqJNh">Discord</a> to contact our support team or our community for tips, tricks, and troubleshooting.
 </p>
 
 <p style="font-family: Arial, sans-serif; font-size: 18px; color: #E74C3C;">
