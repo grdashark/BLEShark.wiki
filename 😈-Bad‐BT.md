@@ -6,19 +6,24 @@
   <i>Discover how to use the Bad-BT feature to inject custom Bluetooth scripts with your BLEShark Nano.</i>
 </p>
 
+## <span style="color: #9B59B6;">🤔 What is Bad-BT</span>
+
+<p style="font-family: Arial, sans-serif;">
+Bad-BT is a Bluetooth injection tool that enables you to deliver custom payloads to Bluetooth devices. This feature allows users to automate interactions, demonstrate security vulnerabilities, or test device resilience. In short, if you connect the BLEShark Nano to a Bluetooth-enabled device, you have full control over it.</p>
+
 ## <span style="color: #E67E22;">❓ How to Use</span>
 
 <p style="font-family: Arial, sans-serif;">
-To use the Bad-BT feature, navigate to the "apps" menu. Select the Bad-BT option and connect to the target device via Bluetooth. Once paired, the BLEShark Nano will automatically connect to it, and you can execute your script instantly.
+To use Bad-BT, navigate to the "Bad-BT" menu. Select the type of script you would like (e.g. "prank"), followed by the script you would like to run. Once you are ready, connect to the target device via Bluetooth. Once paired, the BLEShark Nano will automatically connect to it, and you can instantly execute the script by pressing [S]!
 
 <strong>Note</strong>: If you have previously paired your BLEShark Nano with a device using the TikTok Scroller app, please un-pair it first. The original pairing registers the BLEShark Nano as a mouse, not a keyboard, which prevents the Bad-BT feature from functioning as intended.
 </p>
 
-## <span style="color: #27AE60;">🛠️ How to Create and Upload Scripts</span>
+## <span style="color: #27AE60;">🛠️ How to Upload Your Own Scripts</span>
 
 <strong>Steps to Configure:</strong>
 <ol style="font-family: Arial, sans-serif;">
-  <li>Prepare your script using the Duckyscript language.</li>
+  <li>Prepare your script using the DuckyScript language.</li>
   <li>Navigate to "Extra Settings Mode" on your BLEShark Nano.</li>
   <li>Connect to the Wi-Fi network, and type in the credentials.</li>
   <li>Scroll down and click on "Apps Settings".</li>
@@ -26,11 +31,7 @@ To use the Bad-BT feature, navigate to the "apps" menu. Select the Bad-BT option
   <li>Once uploaded, press "save settings", and it will save the upload to the device.</li>
 </ol>
 
-## <span style="color: #9B59B6;">🤔 What is Bad-BT</span>
-
-<p style="font-family: Arial, sans-serif;">
-Bad-BT is a Bluetooth injection tool that enables you to deliver custom payloads to Bluetooth devices. This feature allows users to automate interactions, demonstrate security vulnerabilities, or test device resilience in a Bluetooth-enabled environment.
-</p>
+<p>To use your uploaded script, select "custom" on the Bad-BT menu.</p>
 
 ## <span style="color: #E74C3C;">⚠️ Warning</span>
 
