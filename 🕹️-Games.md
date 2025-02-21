@@ -39,6 +39,11 @@
   It’s the classic "no internet" game! Jump over obstacles and see how far you can run.
 </p>
 
+<h3 style="color: #34495E; font-family: Arial, sans-serif;">Racing</h3>
+<p style="font-family: Arial, sans-serif;">
+  Hit the track in the Racing Game! Navigate sharp turns and dodge obstacles - push your skills to the limit.
+</p>
+
 <p style="font-family: Arial, sans-serif; text-align: center;">
   <strong>More games coming soon! Stay tuned for updates.</strong>
 </p>
