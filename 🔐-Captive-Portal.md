@@ -21,7 +21,7 @@ To use the Captive Portal app, navigate to "Wi-Fi Tools" and open the app. The B
 <h3>🛠️ How to Edit Captive Portal</h3>
 
 <p><strong>Steps to Configure:</strong></p>
-<ol style="font-family: Arial, sans-serif;">
+<ol>
   <li>Open Extra Settings Mode.</li>
   <li>Connect to the Wi-Fi network.</li>
   <li>Scroll down and click on "captive portal".</li>
