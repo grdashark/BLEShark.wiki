@@ -8,7 +8,7 @@
 
 <h3>❓ What is BLESpam?</h3>
 
-<p style="font-family: Arial, sans-serif;">
+<p>
   BLESpam allows your BLEShark Nano to broadcast customized BLE advertisements to multiple devices simultaneously. In short, it creates fake connection request popups on various Bluetooth-enabled devices. This is useful for penetration testing, stress-testing BLE networks, or educational purposes. 
 </p>
 
@@ -26,7 +26,7 @@
   <li>Power on your BLEShark Nano.</li>
   <li>Navigate to the "Bluetooth Spam" menu.</li>
   <li>Select a spam mode:</li>
-  <ul style="font-family: Arial, sans-serif; list-style-type: circle;">
+  <ul style="list-style-type: circle;">
     <li><strong>Spam All:</strong> Sends a large number of BLE advertisement packets to all of the devices together.</li>
     <li><strong>Android Spam:</strong> Spams Samsung devices (really well), Google devices (not as good), and other BLE-Popup enabled android devices.</li>
     <li><strong>iOS Spam:</strong> Spams iOS phones and iPads (not on Macs!). Works the best with iOS 17.</li>
