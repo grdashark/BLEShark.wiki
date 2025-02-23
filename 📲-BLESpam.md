@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <i>Unleash the power of Bluetooth Low Energy (BLE) spamming with the BLEShark Nano. Easily disrupt, test, and explore Bluetooth devices in range.</i>
+  <i>Unleash the power of Bluetooth Low Energy (BLE) spamming with the BLEShark Nano. Easily test Bluetooth/BLE-enabled devices in range.</i>
 </p>
 
 <h3>❓ What is BLESpam?</h3>
