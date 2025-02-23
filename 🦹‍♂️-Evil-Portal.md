@@ -15,7 +15,7 @@ An Evil Portal is a malicious or deceptive captive portal designed to mimic legi
 <h3>❓ How to Use</h3>
 
 <p style="font-family: Arial, sans-serif;">
-To use the Evil Portal app, navigate to "Wi-Fi Tools" and open the app. The BLEShark Nano will automatically set up an evil Wi-Fi network. When a device connects to this network, your the evil portal will appear as a popup.
+To use the Evil Portal app, navigate to "Wi-Fi Tools" and open the app. The BLEShark Nano will automatically set up an evil Wi-Fi network. When a device connects to this network, the evil portal will appear as a popup.
 </p>
 
 
