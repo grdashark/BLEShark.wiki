@@ -35,14 +35,6 @@
   <li>Start the BLESpam and monitor its activity on nearby devices.</li>
 </ol>
 
-<h3>💬 Customizing BLESpam</h3>
-
-<p>
-  To customize BLESpam, refer to the 
-  <a href="https://github.com/grdashark/BLEShark/wiki/%E2%9A%99%EF%B8%8F-Extra-Settings-Mode" target="_blank" style="text-decoration: none; color: #4A90E2;">
-    Extra Settings Mode Guide</a>. Once in the menu, navigate to "Apps Settings" and locate the "BLESpam Delay" option. Here, you can adjust the delay between packets sent during spam operations.
-</p>
-
 <h3>📜 Legal Disclaimer</h3>
 
 <p>
