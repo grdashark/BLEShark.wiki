@@ -6,7 +6,7 @@
   <i>Learn how to use the Evil Portal feature on your BLEShark Nano.</i>
 </p>
 
-<h3>🤔 What is an Evul Portal</h3>
+<h3>🤔 What is an Evil Portal</h3>
 
 <p>
 An Evil Portal is a malicious or deceptive captive portal designed to mimic legitimate login pages. Typically, captive portals are used in public spaces like cafes, hotels, and airports, requiring users to interact with them before gaining internet access. The BLEShark Nano lets you create a phishing captive portal (or Evil Portal) that tricks users into entering their credentials - which are then captured and stored directly on the device.
