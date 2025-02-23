@@ -1,20 +1,20 @@
-<h1 align="center" style="color: #4A90E2; font-family: Arial, sans-serif;">
+<h1 align="center">
   BLEShark Nano - Captive Portal Guide 🌐
 </h1>
 
-<p align="center" style="font-family: Arial, sans-serif; font-size: 18px;">
+<p align="center">
   <i>Learn how to use the Captive Portal feature on your BLEShark Nano to create custom Wi-Fi portals.</i>
 </p>
 
-## <span style="color: #E67E22;">❓ How to Use</span>
+## <span>❓ How to Use</span>
 
 <p style="font-family: Arial, sans-serif;">
 To use the captive portal app, simply open the app, under "Wi-Fi Tools". The BLEShark Nano will do everything for you. It will create it's own Wi-Fi network with your HTML code. If you connect to the Wi-Fi network, a custom captive portal will appear on your device.
 </p>
 
-## <span style="color: #27AE60;">🛠️ How to Edit Captive Portal</span>
+## <span>🛠️ How to Edit Captive Portal</span>
 
-<strong>Steps to Configure:</strong>
+<p><strong>Steps to Configure:</strong></p>
 <ol style="font-family: Arial, sans-serif;">
   <li>Open Extra Settings Mode.</li>
   <li>Connect to the Wi-Fi network.</li>
@@ -22,14 +22,14 @@ To use the captive portal app, simply open the app, under "Wi-Fi Tools". The BLE
   <li>Click on "upload HTML", and upload your code!</li>
 </ol>
 
-## <span style="color: #9B59B6;">🤔 What is a Captive Portal</span>
+## <span>🤔 What is a Captive Portal</span>
 
-<p style="font-family: Arial, sans-serif;">
+<p>
 A captive portal is a web page that is displayed to users when they connect to a Wi-Fi network. It is commonly used in public places like cafes, hotels, or airports, where users must interact with the portal before accessing the internet. The BLEShark Nano allows you to create your own captive portal.
 </p>
 
-## <span style="color: #E74C3C;">⚠️ Warning</span>
+## <span>⚠️ Warning</span>
 
-<p align="center" style="color: #E74C3C; font-family: Arial, sans-serif; font-weight: bold;">
+<p align="center">
   <strong>Warning:</strong> The Captive Portal feature is intended for ethical use only. Unauthorized use for malicious purposes is illegal and strictly prohibited.
 </p>
