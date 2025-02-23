@@ -30,6 +30,6 @@ A captive portal is a web page that is displayed to users when they connect to a
 
 <h3>⚠️ Warning</h3>
 
-<p align="center">
+<p>
   <strong>Warning:</strong> The Captive Portal feature is intended for ethical use only. Unauthorized use for malicious purposes is illegal and strictly prohibited.
 </p>
