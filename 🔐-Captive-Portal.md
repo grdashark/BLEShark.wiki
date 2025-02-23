@@ -14,7 +14,7 @@ A captive portal is a web page that is displayed to users when they connect to a
 
 <h3>❓ How to Use</h3>
 
-<p style="font-family: Arial, sans-serif;">
+<p>
 To use the Captive Portal app, navigate to "Wi-Fi Tools" and open the app. The BLEShark Nano will automatically set up a Wi-Fi network embedded with your custom HTML code. When a device connects to this network, your personalized captive portal will appear as a popup.
 </p>
 
