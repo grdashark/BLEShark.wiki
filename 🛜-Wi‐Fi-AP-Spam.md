@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <i>Generate and hundreds of Wi-Fi access points (APs) to flood the airwaves with entertaining or custom messages using the BLEShark Nano.</i>
+  <i>Generate hundreds of Wi-Fi access points (APs) to flood the airwaves with entertaining or custom messages using the BLEShark Nano.</i>
 </p>
 
 <h3>❓ What is Wi-Fi AP Spam?<h3>
