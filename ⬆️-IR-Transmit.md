@@ -2,7 +2,7 @@
 <p align="center">
   <i>Send saved infrared signals from your BLEShark Nano.</i>
 </p>
-<h3>❓ What is the Transmit App?</h3>
+<h3>🤔 What is the Transmit App?</h3>
 <p>The "Transmit" app lets you send previously recorded infrared (IR) commands to control TVs, AC units, and other IR-based devices. With this app, you can manually select and transmit each command as needed. For a faster experience, consider using the <a href="https://github.com/grdashark/BLEShark/wiki/%F0%9F%9A%A6-IR-Remote">IR Remote</a> app, which offers quicker access to commands depending on your usage.</p>
 <h3>🛠️ How to Use</h3>
 <h4>Sending a Command:</h4>
