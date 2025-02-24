@@ -6,7 +6,7 @@
   <i>View and scroll through custom text files directly on your BLEShark Nano.</i>
 </p>
 
-<h3>🤔 What is the TxtViewer App</h3>
+<h3>🤔 What is the TxtViewer App?</h3>
 
 <p>
 The TxtViewer app allows your BLEShark Nano to read any text file on it's OLED display - perfect for notes, presentations, or documentation! With smooth scrolling, seamless word wrapping, and an intuitive built-in scroll bar, you can browse long documents effortlessly, even on the tiny display. (Yep, you can use this for exams 😉)
