@@ -6,7 +6,7 @@
   <i>Unleash the power of Bluetooth Low Energy (BLE) spamming with the BLEShark Nano. Easily test Bluetooth/BLE-enabled devices in range.</i>
 </p>
 
-<h3>❓ What is BLESpam?</h3>
+<h3>🤔 What is BLESpam?</h3>
 
 <p>
   BLESpam allows your BLEShark Nano to broadcast customized BLE advertisements to multiple devices simultaneously. In short, it creates fake connection request popups on various Bluetooth-enabled devices. This is useful for penetration testing, stress-testing BLE networks, or educational purposes. 
@@ -16,7 +16,7 @@
   ⚠️ Note: This feature is intended for ethical use and testing only. Unauthorized use is prohibited.
 </p>
 
-<h3>🤔 How to Use BLESpam</h3>
+<h3>🛠️ How to Use BLESpam</h3>
 
 <p>
   Follow these steps to activate BLESpam on your BLEShark Nano:
