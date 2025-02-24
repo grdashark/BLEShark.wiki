@@ -1,19 +1,19 @@
-<h1 align="center" style="color: #4A90E2; font-family: Arial, sans-serif;">
+<h1 align="center">
   BLEShark Nano - Getting Started 📜
 </h1>
 
-<p align="center" style="font-family: Arial, sans-serif; font-size: 18px;">
+<p align="center">
   <i>A simple guide to quickly set up your BLEShark Nano!</i>
 </p>
 
-## <span style="color: #E67E22;">❓ Setup Guide</span>
+<h3>🤔 Setup Guide</h3>
 
-<p style="font-family: Arial, sans-serif;">
+<p>
   Welcome to your BLEShark Nano! This guide will walk you through the setup process. Before starting, ensure your device is <strong>fully charged</strong>. <br><strong>Keep the switch ON while charging!</strong>
 </p>
 
 <strong>Follow these steps to set up your BLEShark Nano:</strong>
-<ol style="font-family: Arial, sans-serif;">
+<ol>
   <li>Turn on your BLEShark Nano.</li>
   <li>Press any button to begin.</li>
   <li>Find and connect to the Wi-Fi network displayed on your BLEShark Nano screen.</li>
@@ -29,16 +29,16 @@
   Once connected, your BLEShark Nano will automatically download and install the latest firmware update. You're all set!
 </p>
 
-## <span style="color: #27AE60;">🤔 Troubleshooting</span>
+<h3>❓ Troubleshooting</h3>
 
-<p style="font-family: Arial, sans-serif; font-weight: bold;">
+<p>
   ⚠️ <strong>For Samsung users:</strong> If the captive portal doesn’t appear, you may see a message like "Internet may not be available" when connecting to Wi-Fi. Tap <strong>"Connect only this time" or "Always connect"</strong>. If the portal still doesn’t show, open a browser and go to <code>neverssl.com</code> to force the login page.
 </p>
 
-<p style="font-family: Arial, sans-serif; font-weight: bold;">
+<p>
   ⚠️ <strong>VPN Users:</strong> If you have a VPN enabled, the captive portal may not appear. Disable your VPN before connecting to the BLEShark Nano’s Wi-Fi.
 </p>
 
-<p style="font-family: Arial, sans-serif;">
+<p>
   If you experience any other issues, contact our support team at <code>support@infishark.com</code>.
 </p>
