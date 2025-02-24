@@ -6,7 +6,7 @@
   <i>Record and save infrared signals from remote controls for future use.</i>
 </p>
 
-<h3>❓ What is the Receive App?</h3>
+<h3>🤔 What is the Receive App?</h3>
 
 <p>
 The "Receive" app allows you to capture infrared (IR) signals from various remote controls and store them on your BLEShark Nano. Once recorded, these commands can be replayed using the "Remote" or "Transmit" apps. This feature is useful for cloning TV remotes, AC remotes, and other IR-based devices.
