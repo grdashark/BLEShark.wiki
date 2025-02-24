@@ -6,7 +6,7 @@
   <i>Learn how to execute Wi-Fi deauthentication attacks with your BLEShark Nano for network testing and security analysis.</i>
 </p>
 
-<h3>❓ What is a Deauth Attack?</h3>
+<h3>🤔 What is a Deauth Attack?</h3>
 
 <p>
   A deauthentication (deauth) attack disconnects devices from a Wi-Fi network by sending false deauth packets to the network. This feature is intended for security professionals to test Wi-Fi vulnerabilities or troubleshoot network issues.
