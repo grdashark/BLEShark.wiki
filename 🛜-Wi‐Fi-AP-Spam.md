@@ -6,11 +6,23 @@
   <i>Generate hundreds of Wi-Fi access points (APs) to flood the airwaves with entertaining or custom messages using the BLEShark Nano.</i>
 </p>
 
-<h3>❓ What is Wi-Fi AP Spam?</h3>
+<h3>🤔 What is Wi-Fi AP Spam?</h3>
 
 <p>
   Wi-Fi AP spamming is a feature that allows the BLEShark Nano to create hundreds of fake Wi-Fi networks by broadcasting beacon packets. These networks are visible to nearby devices, making it a great way to grab attention or just have fun!
 </p>
+
+<h3>🛠️ How to Use</h3>
+
+<p>
+  Follow these steps to start creating hundreds of Wi-Fi networks with your BLEShark Nano:
+</p>
+
+<ol>
+  <li>Navigate to the <strong>AP Spam</strong> menu on your BLEShark Nano.</li>
+  <li>Press [S] on your desired mode (rickrolls, random, funny, duplicate, or custom networks).</li>
+  <li>To stop the AP spam, simply press [S] again.</li>
+</ol>
 
 <h3>🌐 Modes of Operation</h3>
 
@@ -25,18 +37,6 @@
   <li><strong>Duplicate Networks:</strong> Creates multiple networks with the same name to confuse devices or users.</li>
   <li><strong>Custom Networks:</strong> Use your own creations!</li>
 </ul>
-
-<h3>🤔 How to Use</h3>
-
-<p>
-  Follow these steps to start creating hundreds of Wi-Fi networks with your BLEShark Nano:
-</p>
-
-<ol>
-  <li>Navigate to the <strong>AP Spam</strong> menu on your BLEShark Nano.</li>
-  <li>Press [S] on your desired mode (rickrolls, random, funny, duplicate, or custom networks).</li>
-  <li>To stop the AP spam, simply press [S] again.</li>
-</ol>
 
 <p>
   ⚠️ <strong>Note:</strong> Wi-Fi AP spamming is intended for educational purposes. Ensure you follow local laws and regulations when using this feature.
