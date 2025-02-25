@@ -1,4 +1,4 @@
-<h1 align="center"> BLEShark Nano - IR Transmit Guide ⬇️ </h1>
+<h1 align="center"> BLEShark Nano - IR Transmit Guide ⬆️ </h1>
 <p align="center">
   <i>Send saved infrared signals from your BLEShark Nano.</i>
 </p>
